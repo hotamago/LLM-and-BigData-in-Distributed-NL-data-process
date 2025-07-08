@@ -1,6 +1,6 @@
 gemini:
   api_key:
-  - YOUR_GOOGLE_API_KEY
+  # - YOUR_GOOGLE_API_KEY
   - YOUR_GOOGLE_API_KEY
   - YOUR_GOOGLE_API_KEY
 openrouter:
@@ -45,11 +45,17 @@ langflow:
           key: google_api_key
           value: ''
     process_data:
-      name: SparkLLM_v2.json
+      # name: SparkLLM_v2.json
+      # tweaks:
+      #   api_key:
+      #     id: GoogleGenerativeAIModel-UdtFp
+      #     key: api_key
+      #     value: ''
+      name: SparkLLM.json
       tweaks:
         api_key:
-          id: GoogleGenerativeAIModel-UdtFp
-          key: api_key
+          id: GoogleGenerativeAIModel-WF3Qa
+          key: google_api_key
           value: ''
 run_api_langflow: false
 serper:
