@@ -45,18 +45,18 @@ langflow:
           key: google_api_key
           value: ''
     process_data:
-      # name: SparkLLM_v2.json
-      # tweaks:
-      #   api_key:
-      #     id: GoogleGenerativeAIModel-UdtFp
-      #     key: api_key
-      #     value: ''
-      name: SparkLLM.json
+      name: SparkLLM_v2.json
       tweaks:
         api_key:
-          id: GoogleGenerativeAIModel-WF3Qa
-          key: google_api_key
+          id: GoogleGenerativeAIModel-UdtFp
+          key: api_key
           value: ''
+      # name: SparkLLM.json
+      # tweaks:
+      #   api_key:
+      #     id: GoogleGenerativeAIModel-WF3Qa
+      #     key: google_api_key
+      #     value: ''
 run_api_langflow: false
 serper:
   api_key:
