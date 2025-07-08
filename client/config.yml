@@ -3,6 +3,9 @@ gemini:
   - YOUR_GOOGLE_API_KEY
   - YOUR_GOOGLE_API_KEY
   - YOUR_GOOGLE_API_KEY
+openrouter:
+  api_key:
+  - YOUR_OPENROUTER_API_KEY
 hdfs_subpath:
   data_processed: /path/to/save/data_processed.parquet
   final_data: /path/to/save/final_data.parquet
@@ -42,11 +45,11 @@ langflow:
           key: google_api_key
           value: ''
     process_data:
-      name: SparkLLM.json
+      name: SparkLLM_v2.json
       tweaks:
         api_key:
-          id: GoogleGenerativeAIModel-WF3Qa
-          key: google_api_key
+          id: GoogleGenerativeAIModel-UdtFp
+          key: api_key
           value: ''
 run_api_langflow: false
 serper:
