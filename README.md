@@ -19,12 +19,15 @@
    ```bash
    cd LLM-and-BigData-in-Distributed-NL-data-process
    ```
-3. Run the Docker setup script (Must have docker to run):
+3. Add your API keys: copy `client/config.example.yml` to `client/config.yml` (created
+   automatically on first run) and fill in `gemini.api_key` and `openrouter.api_key`.
+   `client/config.yml` is ignored by git, so keys never get committed.
+4. Run the Docker setup script (Must have docker to run):
    ```bash
    cd docker
    ./run.cmd
    ```
-4. Access the application at `http://localhost:3005`.
+5. Access the application at `http://localhost:3005`.
 
 ## Architecture
 ![Docker Compose Visualization](docker/docker-compose.VizFormats.png)
