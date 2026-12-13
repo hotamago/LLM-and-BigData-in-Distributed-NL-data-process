@@ -1,6 +1,6 @@
 # <span style="color:#2e6c80">LLM and BigData in Process NL Data from Internet</span>
 
-![Build Status](https://img.shields.io/badge/build-passing-brightgreen) ![License](https://img.shields.io/badge/license-MIT-blue)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 ## <span style="color:#2e6c80">Table of Contents</span>
 

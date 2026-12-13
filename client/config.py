@@ -1,9 +1,13 @@
 import json
 import yaml
 import os
+import shutil
 
-# Load config
-def load_config(config_path="config.yml"):
+# Load config; config.yml holds your API keys and is not in git.
+# On first run it is created from config.example.yml.
+def load_config(config_path="config.yml", example_path="config.example.yml"):
+    if not os.path.exists(config_path) and os.path.exists(example_path):
+        shutil.copyfile(example_path, config_path)
     with open(config_path) as f:
         return yaml.load(f, Loader=yaml.FullLoader)
 
